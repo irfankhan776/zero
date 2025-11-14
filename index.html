@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zero Barbershop — Premium Men's Barbershop in Feldkirch</title>
+    <meta name="description" content="Zero Barbershop — Exclusive men's barbershop in Feldkirch, Austria. Precision haircuts, hot towel shaves, beard sculpting & luxury grooming. Book online.">
+    <meta name="keywords" content="barbershop, men's grooming, feldkirch, austria, luxury barber, futuristic, haircut, shave, booking, hot towel shave, beard trim">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zerobarbershop.at/">
+    <meta property="og:title" content="Zero Barbershop — Premium Men's Barbershop in Feldkirch">
+    <meta property="og:description" content="Exclusive men's barbershop in Feldkirch, Austria. Precision haircuts, hot towel shaves, beard sculpting & luxury grooming. Book online.">
+    <meta property="og:image" content="/og-image.jpg"> <!-- Placeholder image -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://zerobarbershop.at/">
+    <meta property="twitter:title" content="Zero Barbershop — Premium Men's Barbershop in Feldkirch">
+    <meta property="twitter:description" content="Exclusive men's barbershop in Feldkirch, Austria. Precision haircuts, hot towel shaves, beard sculpting & luxury grooming. Book online.">
+    <meta property="twitter:image" content="/og-image.jpg"> <!-- Placeholder image -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #0A0A0F;
+        color: #E0E0E0;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Orbitron', sans-serif;
+      }
+      .glass-card {
+        background: rgba(16, 18, 27, 0.5);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      .neon-glow-button {
+        transition: all 0.3s ease-in-out;
+        box-shadow: 0 0 5px rgba(0, 255, 255, 0), 0 0 10px rgba(0, 255, 255, 0);
+      }
+      .neon-glow-button:hover, .neon-glow-button:focus {
+        box-shadow: 0 0 10px rgba(0, 255, 255, 0.5), 0 0 20px rgba(0, 255, 255, 0.3);
+        transform: translateY(-2px);
+      }
+      .luminous-line {
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.5) 50%, transparent);
+      }
+      .animated-bg {
+        background: radial-gradient(circle at 10% 20%, rgba(0, 255, 255, 0.05), transparent 30%),
+                    radial-gradient(circle at 90% 80%, rgba(255, 0, 255, 0.05), transparent 30%),
+                    #0A0A0F;
+        background-size: 200% 200%;
+        animation: move-background 30s ease-in-out infinite alternate;
+      }
+      @keyframes move-background {
+          0% { background-position: 0% 0%; }
+          100% { background-position: 100% 100%; }
+      }
+      @media (max-width: 768px) {
+        .animated-bg {
+          animation: none;
+        }
+      }
+      /* Custom scrollbar for chatbot */
+      .chatbot-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .chatbot-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .chatbot-scrollbar::-webkit-scrollbar-thumb {
+        background: rgba(0, 255, 255, 0.3);
+        border-radius: 3px;
+      }
+      .chatbot-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: rgba(0, 255, 255, 0.6);
+      }
+      /* Styles for date/time picker icon */
+      input[type="date"]::-webkit-calendar-picker-indicator {
+        filter: invert(1) brightness(0.8) sepia(1) hue-rotate(140deg);
+        cursor: pointer;
+      }
+      /* Styles for dropdown options */
+      select option {
+        background: #0A0A0F;
+        color: #E0E0E0;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.553.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    
+    <!-- JSON-LD for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarberShop",
+      "name": "Zero Barbershop",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Schlossergasse 8",
+        "addressLocality": "Feldkirch",
+        "postalCode": "6800",
+        "addressCountry": "AT"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "47.2393",
+        "longitude": "9.5983"
+      },
+      "url": "https://zerobarbershop.at/",
+      "telephone": "+43555000000",
+      "email": "hello@zerobarbershop.at",
+      "description": "Exclusive men's barbershop in Feldkirch, Austria, combining craftsmanship and futuristic style. We offer precision haircuts, hot towel shaves, beard sculpting, and luxury grooming services.",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "19:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      ],
+      "priceRange": "€€"
+    }
+    </script>
+  </body>
+</html>
